@@ -14,14 +14,14 @@ typedef struct DList {
 
 int buscar_paciente_reverso(DList *list, int id_procurado) {
     if (list == NULL || list->tail == NULL) {
-        return 0; // Lista vazia
+        return 0; 
     }
 
     Paciente *atual = list->tail;
 
     while (atual != NULL) {
         if (atual->id == id_procurado) {
-            return 1; // Encontrou
+            return 1; 
         }
         atual = atual->previous; 
     }
